@@ -18,6 +18,24 @@ A comprehensive collection of specialized AI agents designed to accelerate and e
 
 3. **Restart Claude Code** to load the new agents.
 
+## Codex Skills
+
+This fork also carries shared Codex skills for workflow standards that should follow projects across workspaces.
+
+Included skills:
+- `commit-message-standard` - durable commit style with issue-key-aware subjects, meaningful bodies, verification, and secret-safety checks.
+- `pr-merge-readiness-gate` - pre-merge/pre-close PR gate for status checks, unresolved review threads, and automated Codex/agent/bot quality and security findings.
+- `supabase-project-switcher` - project-scoped Supabase MCP and CLI switching with read-only MCP defaults and tracker synchronization guidance.
+
+Install or refresh the shared Codex skills:
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R codex-skills/* ~/.codex/skills/
+```
+
+Restart or reload Codex after copying so the skill list is refreshed.
+
 ## 🚀 Quick Start
 
 Agents are automatically available in Claude Code. Simply describe your task and the appropriate agent will be triggered. You can also explicitly request an agent by mentioning their name.
